@@ -2,23 +2,23 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Próxima parada</title>
-    <link>https://USUARIO.github.io/p12-gonzalez-ivan/</link>
+    <link>https://ivanbenson.github.io/p12-Gonz-lez-Iv-n/</link>
     <description>Blog sobre trenes, vías y estaciones.</description>
     <language>es-es</language>
     <lastBuildDate>Fri, 18 Dec 2026 17:30:00 +0100</lastBuildDate>
-    <atom:link href="https://USUARIO.github.io/p12-gonzalez-ivan/rss.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://ivanbenson.github.io/p12-Gonz-lez-Iv-n/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Por qué en España hay dos anchos de vía</title>
-      <link>https://USUARIO.github.io/p12-gonzalez-ivan/entradas/2026-12-18-ancho-de-via.html</link>
+      <link>https://ivanbenson.github.io/p12-Gonz-lez-Iv-n/entradas/2026-12-18-ancho-de-via.html</link>
       <description>La red convencional usa el ancho ibérico y la de alta velocidad, el estándar.</description>
-      <guid>https://USUARIO.github.io/p12-gonzalez-ivan/entradas/2026-12-18-ancho-de-via.html</guid>
+      <guid>https://ivanbenson.github.io/p12-Gonz-lez-Iv-n/entradas/2026-12-18-ancho-de-via.html</guid>
       <pubDate>Fri, 18 Dec 2026 17:30:00 +0100</pubDate>
     </item>
     <item>
       <title>Bienvenida al blog</title>
-      <link>https://USUARIO.github.io/p12-gonzalez-ivan/entradas/2026-12-18-bienvenida.html</link>
+      <link>https://ivanbenson.github.io/p12-Gonz-lez-Iv-n/entradas/2026-12-18-bienvenida.html</link>
       <description>Un blog sobre trenes, con dos entradas por semana en vacaciones.</description>
-      <guid>https://USUARIO.github.io/p12-gonzalez-ivan/entradas/2026-12-18-bienvenida.html</guid>
+      <guid>https://ivanbenson.github.io/p12-Gonz-lez-Iv-n/entradas/2026-12-18-bienvenida.html</guid>
       <pubDate>Fri, 18 Dec 2026 17:15:00 +0100</pubDate>
     </item>
   </channel>
