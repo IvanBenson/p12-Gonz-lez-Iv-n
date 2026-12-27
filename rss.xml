@@ -5,8 +5,15 @@
     <link>https://ivanbenson.github.io/p12-Gonz-lez-Iv-n/</link>
     <description>Blog sobre trenes, vías y estaciones.</description>
     <language>es-es</language>
-    <lastBuildDate>Fri, 25 Dec 2026 23:45:00 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:30:00 +0100</lastBuildDate>
     <atom:link href="https://ivanbenson.github.io/p12-Gonz-lez-Iv-n/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Los Civia, los trenes de Cercanías</title>
+      <link>https://ivanbenson.github.io/p12-Gonz-lez-Iv-n/entradas/2026-12-27-civia.html</link>
+      <description>Son las series 462, 463, 464 y 465.</description>
+      <guid>https://ivanbenson.github.io/p12-Gonz-lez-Iv-n/entradas/2026-12-27-civia.html</guid>
+      <pubDate>Sun, 27 Dec 2026 11:30:00 +0100</pubDate>
+    </item>
     <item>
       <title>Renfe y Adif: quién hace qué</title>
       <link>https://ivanbenson.github.io/p12-Gonz-lez-Iv-n/entradas/2026-12-25-renfe-adif.html</link>
